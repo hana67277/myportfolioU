@@ -1,0 +1,131 @@
+{
+  "source": "turn.mp4.gif (uploaded animated GIF; 16 frames, 358x267, 600ms/frame)",
+  "frameCount": 16,
+  "sourceFrameRateApprox": 1.667,
+  "background": {
+    "rgb": [
+      251,
+      189,
+      33
+    ],
+    "hex": "#FBBD21",
+    "note": "Representative dominant border pixel; source GIF uses visible colour dithering, so its background is not one perfectly uniform RGB value."
+  },
+  "center": "/assets/center.webp",
+  "spokes": [],
+  "angleConvention": "0=right, 90=down, 180=left, 270=up; per-frame angle estimates are interpolated from the visible direction sequence. The uploaded clip covers an incomplete sweep, not a complete 360-degree rotation.",
+  "frames": [
+    {
+      "file": "/assets/frames/frame-000.webp",
+      "sourceFrame": 0,
+      "angle": null,
+      "kind": "center",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-001.webp",
+      "sourceFrame": 1,
+      "angle": 270,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-002.webp",
+      "sourceFrame": 2,
+      "angle": 282,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-003.webp",
+      "sourceFrame": 3,
+      "angle": 315,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-004.webp",
+      "sourceFrame": 4,
+      "angle": 342,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-005.webp",
+      "sourceFrame": 5,
+      "angle": 354,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-006.webp",
+      "sourceFrame": 6,
+      "angle": 0,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-007.webp",
+      "sourceFrame": 7,
+      "angle": 12,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-008.webp",
+      "sourceFrame": 8,
+      "angle": 38,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-009.webp",
+      "sourceFrame": 9,
+      "angle": 62,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-010.webp",
+      "sourceFrame": 10,
+      "angle": 82,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-011.webp",
+      "sourceFrame": 11,
+      "angle": 100,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-012.webp",
+      "sourceFrame": 12,
+      "angle": 135,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-013.webp",
+      "sourceFrame": 13,
+      "angle": 160,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-014.webp",
+      "sourceFrame": 14,
+      "angle": 180,
+      "kind": "gaze",
+      "durationMs": 600
+    },
+    {
+      "file": "/assets/frames/frame-015.webp",
+      "sourceFrame": 15,
+      "angle": null,
+      "kind": "center",
+      "durationMs": 600
+    }
+  ]
+}

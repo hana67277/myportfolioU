@@ -1,0 +1,16 @@
+{
+  "name": "hana-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview --host 0.0.0.0"},
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "^5.2.6",
+    "@fontsource/dancing-script": "^5.2.6",
+    "@fontsource/familjen-grotesk": "^5.2.6",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.11",
+    "vite": "^6.4.1"
+  },
+  "devDependencies": {}
+}
